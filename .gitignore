@@ -1,0 +1,8 @@
+# MATLAB
+*.asv
+*.mat
+slprj/
+*.slxc
+# Arduino build
+build/
+.DS_Store
